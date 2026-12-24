@@ -1,5 +1,6 @@
 # Yonsei-HW-1-Q3
 Guide on how to work on this together: 
+
 Step 1: 
 1. Click on HW1_Q3.py.
 2. Click Download raw file.
